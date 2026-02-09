@@ -1,0 +1,3 @@
+I learnt the basics of Semantic HTML. One onf them was the HTLM elements such as the header, footer, p,nav, ul, li, h1, h2 and more
+I also learnt how to change the size of the headrer using h1, h2, ...
+I learnt that all elements must always be closed for example <p> </p>
